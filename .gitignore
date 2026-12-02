@@ -234,3 +234,6 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+
+# Editor settings (contain local server details)
+.idea/
